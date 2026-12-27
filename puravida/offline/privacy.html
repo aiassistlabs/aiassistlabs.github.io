@@ -73,18 +73,19 @@
   }
   a { color: var(--accent); }
   a:hover { text-decoration: none; }
+  code, a {overflow-wrap:anywhere}
+  summary {cursor:pointer;font-weight:600;padding:.8rem 0}
 </style>
 </head>
 <body>
 <main>
   <h1>Privacy Policy for Pura Vida Offline Backgammon</h1>
   <p class="meta">
-    Effective October 25, 2026 · Updated December 26, 2026<br>
-    Applies to the paid offline Android edition, <code>com.aiassistlabs.puravida.offline</code>.</p>
+    Effective October 25, 2026 · Updated December 27, 2026<br>
+    Applies to the paid offline Android edition.</p>
 
   <h2>The short version</h2>
-  <p>In Pura Vida Offline Backgammon, you play against Marlow, the computer opponent. AI ASSIST LLC provides
-    the game. You can play without an account or sign-in. Your settings, record and dice history
+  <p>In Pura Vida Offline Backgammon, you play against Marlow, the computer opponent. You can play without an account or sign-in. Your settings, record and dice history
     stay on your device. The app
     does not send your gameplay or settings to us or a game server. The game may show announcements for our own multiplayer editions. We use no analytics or tracking.</p>
 
@@ -101,15 +102,16 @@
   <p>The current board, dice and cube are held in memory during play. You can continue an unfinished game
     within the same session. Closing the app ends that session.</p>
   <p>When the game rejects a checker touch, it can write the reason and details about the turn and legal moves
-    to the device's diagnostic log. The app does not send these logs to AI ASSIST LLC.</p>
+    to the device's diagnostic log. The app does not send these logs to us.</p>
   <p>The app is configured to exclude its data from Android cloud backup and device-to-device transfer. It also
     opts out of Android WebView usage metrics.</p>
 
   <h2>What leaves your device</h2>
-  <h2>Multiplayer announcements</h2>
+  <p>The game can check for announcements. You can also choose to email us or open a link.</p>
+  <h3>Multiplayer announcements</h3>
   <p>Playing against Marlow requires no internet connection. Builds without internet permission do not check
     for announcements. In builds with this feature, the home screen automatically requests a signed file from
-    promotions.aiassistlabs.com over HTTPS, normally once a week. A failed request can retry after an hour.
+    our announcement service over HTTPS, normally once a week. A failed request can retry after an hour.
     Announcements never appear during play.</p>
   <p>Before showing an offer, Android checks locally for the Free and Premium multiplayer editions only.
     Free owners see only Premium offers. Premium owners see neither. We never send installation status to the
@@ -136,19 +138,23 @@
   <p>The app is intended for people aged 13 and over.
   </p>
   <p>For questions about children and privacy,
-    email <a href="mailto:support@aiassistlabs.com">support@aiassistlabs.com</a>.</p>
+    email <a href="mailto:support@aiassistlabs.com">player support</a>.</p>
 
   <h2>Changes to this policy</h2>
   <p>We will update this policy and its effective date if the app's data practices change.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy go to AI ASSIST LLC at
-    <a href="mailto:support@aiassistlabs.com">support@aiassistlabs.com</a>. If you contact us, we receive the email
+  <p>For questions about this policy, contact
+    <a href="mailto:support@aiassistlabs.com">player support</a>. If you contact us, we receive the email
     address and message you choose to send.</p>
 
-  <footer>
-    <p><a href="/">AI Assist LLC</a> is a Florida limited liability company.</p>
-  </footer>
+  <details>
+    <summary>Developer, privacy contact and technical details</summary>
+    <p>AI ASSIST LLC, a Florida limited liability company, provides this game.
+      Email <a href="mailto:support@aiassistlabs.com">support@aiassistlabs.com</a> for privacy inquiries.</p>
+    <p>Android application ID <code>com.aiassistlabs.puravida.offline</code></p>
+    <p>Announcement service <code>promotions.aiassistlabs.com</code></p>
+  </details>
 </main>
 </body>
 </html>
